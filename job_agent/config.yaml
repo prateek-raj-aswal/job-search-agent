@@ -1,0 +1,24 @@
+# Job Discovery Agent — User Configuration
+# All fields are optional. Leave blank to use resume defaults.
+
+# Target location (city, country, or region)
+location: "India"
+
+# Set to true to filter for remote jobs only
+remote: false
+
+# Minimum salary (used by Adzuna; currency depends on adzuna_country)
+salary_min:
+
+# Adzuna country code: in=India, gb=UK, us=US, au=Australia, etc.
+adzuna_country: "in"
+
+# Extra search keywords to add (appended to resume-derived queries)
+include_keywords: []
+  # - "fintech"
+  # - "startup"
+
+# Keywords that disqualify a search query if present
+exclude_keywords: []
+  # - "sales"
+  # - "marketing"
